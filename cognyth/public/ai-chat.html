@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cognyth Intelligence</title>
+  <link rel="stylesheet" href="ai-chat.css" />
+</head>
+
+<body class="cd-body dark">
+
+<aside class="left-menu">
+  <div class="left-head">
+    <div class="brand">
+      <div class="logo">Cognyth</div>
+      <div class="sub">SuperAI</div>
+    </div>
+    <button id="new-chat-btn" class="btn btn-primary">＋ New Chat</button>
+  </div>
+
+  <div id="chat-list" class="convos"></div>
+
+  <div class="left-footer">
+    <button id="theme-toggle" title="Toggle theme">🌙</button>
+  </div>
+</aside>
+
+<main class="main-area">
+  <div id="chat-box" class="chat-window">
+    <div class="chat-content-inner">
+      <div class="system-msg">
+        Welcome to Cognyth SuperAI.
+      </div>
+      
+      <div id="c-loader" class="loader-wrapper hidden">
+        <div class="c-ring"></div>
+        <span>Cognyth is thinking...</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="input-section">
+    <div class="input-bar">
+      <textarea
+        id="user-input"
+        placeholder="Ask Cognyth anything…"
+        rows="1"
+        oninput="this.style.height = ''; this.style.height = this.scrollHeight + 'px'"
+      ></textarea>
+      <button id="send-btn" aria-label="Send">⬆</button>
+      <button id="voice-btn" aria-label="Voice">🎤</button>
+
+    </div>
+    <div class="legal-footer">@ Cognyth 2025 All Rights Reserved</div>
+  </div>
+</main>
+
+<script src="ai-chat.js"></script>
+</body>
+</html>
